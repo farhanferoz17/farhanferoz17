@@ -5,7 +5,7 @@ He is a Software Engineer at MarginEdge, where he contributes to building and im
 
 Alongside his software engineering career, Farhan has extensive experience in higher education. He has served as a Senior Instructor in the Department of Computer Science at the Asian University for Women and also worked as a Lecturer in the Department of Computer Science and Engineering at BRAC University. Over the years, he has taught a wide range of courses, including programming, data structures, algorithms, database systems, discrete mathematics, and competitive programming.
 
-He earned both his Bachelor’s and Master’s degrees in Computer Science and Engineering from the Bangladesh University of Engineering and Technology (BUET) in 2021 and 2026, respectively. His academic and research interests include Human–Computer Interaction, cognitive load and learning design, machine learning, quantum computing, and bioinformatics.
+He earned both his Bachelor’s degree in Computer Science and Engineering from the Bangladesh University of Engineering and Technology (BUET) in 2021. His academic and research interests include Human–Computer Interaction, cognitive load and learning design, machine learning, quantum computing, and bioinformatics.
 
 Outside of his professional and academic work, Farhan is enthusiastic about problem-solving, competitive programming, fitness, calisthenics, and sports. He is also deeply passionate about teaching and making complex computer science concepts easier to understand.
 
