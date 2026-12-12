@@ -1,7 +1,7 @@
 ### Hi there 👋, this is Farhan Feroz
 ![](https://github.com/farhanferoz17/farhanferoz17/blob/main/Github%20Profile%20Image.jpg)
 
-He is a Software Engineer at MarginEdge, where he contributes to building and improving scalable software systems for a fast-growing restaurant technology platform. His professional experience spans backend development, cloud-based architecture, API design, database systems, and modern web technologies. He is particularly interested in developing reliable, efficient, and user-centred software that solves meaningful real-world problems.
+He is a Computer Science Educator with over 5 years of teaching experience and a Software Engineer at MarginEdge, where he contributes to building and improving scalable software systems for a fast-growing restaurant technology platform. His professional experience spans backend development, cloud-based architecture, API design, database systems, and modern web technologies. He is particularly interested in developing reliable, efficient, and user-centred software that solves meaningful real-world problems.
 
 Alongside his software engineering career, Farhan has extensive experience in higher education. He has served as a Senior Instructor in the Department of Computer Science at the Asian University for Women and also worked as a Lecturer in the Department of Computer Science and Engineering at BRAC University. Over the years, he has taught a wide range of courses, including programming, data structures, algorithms, database systems, discrete mathematics, and competitive programming.
 
